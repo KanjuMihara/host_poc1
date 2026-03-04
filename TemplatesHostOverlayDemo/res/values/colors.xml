@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="car_app_ui_action_button_default_background_color">#FF0B5FFF</color>
+    <color name="car_app_ui_action_button_primary_background_color">#FFFF6D00</color>
+    <color name="car_app_ui_action_button_text_color">#FF111111</color>
+    <color name="car_app_ui_floating_button_default_background_color">#FF00A87E</color>
+    <color name="car_app_ui_floating_button_default_text_color">#FFFFFFFF</color>
+    <color name="car_app_ui_hyperlink_text_color">#FF00E5FF</color>
+</resources>

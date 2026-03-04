@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="car_app_ui_button_height">72dp</dimen>
+    <dimen name="car_app_ui_button_corner_radius">18dp</dimen>
+    <dimen name="car_app_ui_content_horizontal_margin">40dp</dimen>
+</resources>

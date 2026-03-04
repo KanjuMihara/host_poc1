@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="car_app_ui_customized">true</bool>
+    <bool name="car_app_ui_is_action_color_overridden">true</bool>
+    <bool name="car_app_ui_action_button_list_button_stretch_horizontal">true</bool>
+</resources>

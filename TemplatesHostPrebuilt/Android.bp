@@ -1,0 +1,20 @@
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+android_app_import {
+    name: "CarTemplatesHost",
+    apk: "CarTemplatesHost.apk",
+    privileged: true,
+    product_specific: true,
+    certificate: "platform",
+    required: ["allowed_privapp_com.android.car.templates.host"],
+}
+
+prebuilt_etc {
+    name: "allowed_privapp_com.android.car.templates.host",
+    src: "com.android.car.templates.host.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+    product_specific: true,
+}
